@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Bai3
+namespace Bai4
 {
     internal class Program
     {
@@ -23,8 +23,8 @@ namespace Bai3
             }
             Console.WriteLine();
 
-            var dstang = numbers.OrderBy(x => x).ToList();
-            Console.Write("Danh sach sau khi sap  xep tang dan: ");
+            var dstang = numbers.OrderByDescending(x => x).ToList();
+            Console.Write("Danh sach sau khi sap xep giam dan: ");
             foreach (var num in dstang)
             {
                 Console.Write(num + " ");
